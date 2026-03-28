@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Khareedo</string>
+    <string name="search_hint">Search products, brands…</string>
+    <string name="filter_by_category">Filter by category</string>
+    <string name="all_categories">All</string>
+    <string name="sort_by">Sort</string>
+    <string name="sort_price_low">Price: Low to High</string>
+    <string name="sort_price_high">Price: High to Low</string>
+    <string name="sort_name">Name (A–Z)</string>
+    <string name="no_results">No products found</string>
+    <string name="no_prices">Price N/A</string>
+    <string name="favorites">Favourites</string>
+    <string name="view_on_site">View on %1$s</string>
+    <string name="add_to_favorites">Add to favourites</string>
+    <string name="added_to_favorites">Added to favourites</string>
+    <string name="remove_from_favorites">Removed from favourites</string>
+    <string name="sign_in_required">Sign in to use favourites</string>
+    <string name="error_no_internet">No internet. Check connection.</string>
+    <string name="error_generic">Something went wrong. Try again.</string>
+    <string name="best_price">Best Price</string>
+    <string name="buy_now">Buy Now →</string>
+    <string name="compare_all_prices">Compare All Prices</string>
+    <string name="at_vendor">at %1$s</string>
+    <string name="product_image">Product image</string>
+    <string name="no_favorites">No favourites yet.\nTap ★ on any product to save it.</string>
+    <string name="loading">Loading products…</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="in_stock">In Stock</string>
+    <string name="out_of_stock">Out of Stock</string>
+</resources>

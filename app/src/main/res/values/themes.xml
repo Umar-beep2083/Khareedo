@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.KhareedoApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/red_primary</item>
+        <item name="colorPrimaryVariant">@color/red_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/black_bg</item>
+        <item name="android:navigationBarColor">@color/black_bg</item>
+        <item name="android:windowBackground">@color/black_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="colorOnSurfaceVariant">@color/gray_light</item>
+        <item name="colorOutlineVariant">@color/black_elevated</item>
+    </style>
+</resources>

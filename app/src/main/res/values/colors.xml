@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Red & Black Theme -->
+    <color name="red_primary">#E53935</color>
+    <color name="red_dark">#B71C1C</color>
+    <color name="red_accent">#FF5252</color>
+    <color name="black_bg">#121212</color>
+    <color name="black_card">#1E1E1E</color>
+    <color name="black_elevated">#2D2D2D</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray_light">#B0B0B0</color>
+    <color name="gray_muted">#737373</color>
+</resources>

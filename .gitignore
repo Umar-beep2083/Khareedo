@@ -1,0 +1,31 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Gradle
+.gradle/
+build/
+
+# Local config
+local.properties
+
+# Firebase credentials (NEVER commit these)
+google-services.json
+app/google-services.json
+serviceAccountKey.json
+*.json.key
+
+# IDE
+.idea/
+*.iml
+
+# Keystore
+*.jks
+*.keystore
+
+# Python
+python/__pycache__/
+python/serviceAccountKey.json
+python/fake_data.json
