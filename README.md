@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Khareedo Farokhat — Pakistan Price Comparison App
 
 A native Android app that helps Pakistani shoppers compare product prices across multiple online stores (Daraz, Telemart, Shophive, iShopping.pk, HomeShopping) in one place.
@@ -112,3 +113,6 @@ favorites/{uid}/items/{itemId}
 
 **Umar Inam Asghar**
 GitHub: [@Umar-beep2083](https://github.com/Umar-beep2083)
+=======
+# Khareedo
+>>>>>>> 059c5db236cc9142c0f4d02f932b662c55a85f25
