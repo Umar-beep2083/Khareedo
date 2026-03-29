@@ -29,3 +29,5 @@ serviceAccountKey.json
 python/__pycache__/
 python/serviceAccountKey.json
 python/fake_data.json
+google-services.json 
+*firebase-adminsdk*.json 
